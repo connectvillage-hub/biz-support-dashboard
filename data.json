@@ -30990,7 +30990,7 @@
    "source": "primer",
    "sourceName": "프라이머",
    "title": "프라이머 프라이머 클럽 모집",
-   "url": "https://primer.kr/apply",
+   "url": "https://primer.kr/apply/closed",
    "date": "2026-11-07",
    "deadline": null,
    "region": "전국",
@@ -37210,7 +37210,7 @@
    "url": "https://www.busan.go.kr/nbgosi",
    "status": "fail",
    "count": 0,
-   "error": "500 Server Error: Internal Server Error for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
   },
   {
    "id": "bscf",
