@@ -3430,20 +3430,6 @@
    ],
    "firstSeen": "2026-08-19"
   },
-  "2dd63c8c4754278f": {
-   "id": "2dd63c8c4754278f",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "부산광역시 북극항로 거점도시 조성 및 연관산업 육성 조례안 입법예고",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79205&gosiGbn=P&curPage=3",
-   "date": "2026-08-08",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-19"
-  },
   "fee6f0cd9471e146": {
    "id": "fee6f0cd9471e146",
    "source": "kidp",
@@ -36819,6 +36805,20 @@
     "사업화"
    ],
    "firstSeen": "2026-12-05"
+  },
+  "fa1c0c23873ce74c": {
+   "id": "fa1c0c23873ce74c",
+   "source": "smtech",
+   "sourceName": "중소기업 기술개발(SMTECH)",
+   "title": "K-제약바이오 프론티어(디지털헬스 의료기기)",
+   "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02886&buclCd=S9J03&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+   "date": "2026-12-08",
+   "deadline": "2026-12-30",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-07"
   }
  },
  "sources": [
@@ -36876,7 +36876,7 @@
    "name": "중소기업 기술개발(SMTECH)",
    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_list.do",
    "status": "ok",
-   "count": 10
+   "count": 11
   },
   {
    "id": "busanstartup",
@@ -36940,7 +36940,7 @@
    "url": "https://www.busan.go.kr/nbgosi",
    "status": "fail",
    "count": 0,
-   "error": "408 Client Error: Request Timeout for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
   },
   {
    "id": "bscf",
