@@ -200,20 +200,6 @@
    ],
    "firstSeen": "2026-08-10"
   },
-  "34b3ba1784298bad": {
-   "id": "34b3ba1784298bad",
-   "source": "bepa",
-   "sourceName": "부산경제진흥원",
-   "title": "2026년 「홍보영상 제작 및 온라인 게시지원 」제안서 평가위원(후보자) 등록 신청 공고",
-   "url": "https://www.bepa.kr/kor/view.do?no=1502&idx=19391&view=view&pageIndex=1&sv=&sw=&sdate=&edate=&periodState=all&state=end&temporary=0&items=소상공인",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "홍보·마케팅"
-   ],
-   "firstSeen": "2026-08-10"
-  },
   "16a3d2a38a18b9a1": {
    "id": "16a3d2a38a18b9a1",
    "source": "semas",
@@ -242,134 +228,6 @@
    ],
    "firstSeen": "2026-08-11"
   },
-  "c52b15e29dd6d5d2": {
-   "id": "c52b15e29dd6d5d2",
-   "source": "bepa",
-   "sourceName": "부산경제진흥원",
-   "title": "2026 홍보영상 제작 및 온라인 게시지원 참여희망 소상공인 모집공고",
-   "url": "https://www.bepa.kr/kor/view.do?no=1502&idx=19400&view=view&pageIndex=1&sv=&sw=&sdate=&edate=&periodState=all&state=end&temporary=0&items=소상공인",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "홍보·마케팅",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-12"
-  },
-  "35ae0be45f684037": {
-   "id": "35ae0be45f684037",
-   "source": "kidp",
-   "sourceName": "한국디자인진흥원",
-   "title": "2026년 디자인-기술기업 2차 밋업 참가기업 모집 이후 일정 변경",
-   "url": "https://kidp.or.kr/?menuno=1202",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "전국",
-   "categories": [
-    "네트워킹",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "3b8d8d517872ca59": {
-   "id": "3b8d8d517872ca59",
-   "source": "kocca",
-   "sourceName": "한국콘텐츠진흥원",
-   "title": "2026 KOMICS Thailand 참가기업 모집 공고",
-   "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00092011&menuNo=20410&recptSt=&category=&pageIndex=1&search=&searchWrd=",
-   "date": "2026-08-13",
-   "deadline": "2026-08-31",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "106434c494c62b77": {
-   "id": "106434c494c62b77",
-   "source": "dcb",
-   "sourceName": "부산디자인진흥원",
-   "title": "2026년 부산 디자인 캠퍼스(부산디자인스쿨) 참여 청년 추가 모집(4차) 공고",
-   "url": "https://dcb.or.kr/01_news/?mcode=0401010000&mode=2&no=14489&page=1",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "afd045b14c1f554c": {
-   "id": "afd045b14c1f554c",
-   "source": "btp",
-   "sourceName": "부산테크노파크",
-   "title": "「2026 화장품전문인력양성」하반기 마케팅 실무 교육생 모집 공고",
-   "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013&mode=view&mgr_seq=16&board_seq=9582284",
-   "date": "2026-08-13",
-   "deadline": "2026-08-27",
-   "region": "부산",
-   "categories": [
-    "홍보·마케팅"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "7b1d5891b442d78d": {
-   "id": "7b1d5891b442d78d",
-   "source": "bipa",
-   "sourceName": "부산정보산업진흥원",
-   "title": "부산 AI 페스티벌 - AI 콘텐츠 공모전 개최 안내",
-   "url": "https://bipa.kr/board/business/view?seq=85305",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "69a7a8ed156e871a": {
-   "id": "69a7a8ed156e871a",
-   "source": "bistep",
-   "sourceName": "부산산업과학혁신원",
-   "title": "2026년 제1회 부산연구산업진흥단지 네트워크 교류회",
-   "url": "https://www.bistep.re.kr/kor/CMS/Board/Board.do?mCode=MN008&mode=view&mgr_seq=23&board_seq=5930",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "네트워킹"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "a97873cfad627cf0": {
-   "id": "a97873cfad627cf0",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "부산광역시 지방지적위원회 위원 공개모집 선정결과 공고",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79159&gosiGbn=A&curPage=3",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "ebf19e838ce6af26": {
-   "id": "ebf19e838ce6af26",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "제안서 평가위원 후보자 모집공고(제2차 부산시 해양교육 및 해양문화 활성화 지역(진흥) 계획 수립 용역)",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79150&gosiGbn=A&curPage=3",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
   "8f247668230d5d85": {
    "id": "8f247668230d5d85",
    "source": "busan_gosi",
@@ -383,519 +241,6 @@
     "사업화"
    ],
    "firstSeen": "2026-08-13"
-  },
-  "712b062f71d4a614": {
-   "id": "712b062f71d4a614",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "『2026년 제3회 창업지원센터 청년관 신규 1인창조기업 모집』공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178887",
-   "date": "2026-08-13",
-   "deadline": "2026-09-06",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "fe81a1fe65b73dd9": {
-   "id": "fe81a1fe65b73dd9",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026년 강북창업지원센터 8월 창업교육 프로그램 참가자 모집",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178904",
-   "date": "2026-08-13",
-   "deadline": "2026-08-24",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "1faefd395a822816": {
-   "id": "1faefd395a822816",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026년 지역 혁신 Start-up Demo Day",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178900",
-   "date": "2026-08-13",
-   "deadline": "2026-09-03",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "23ce6f65427783dd": {
-   "id": "23ce6f65427783dd",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "도봉구 중소기업창업보육센터 신규 입주기업 모집 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178898",
-   "date": "2026-08-13",
-   "deadline": "2026-08-26",
-   "region": "전국",
-   "categories": [
-    "입주기업",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "09c7554089c24c80": {
-   "id": "09c7554089c24c80",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026년 제4차 국립공주대학교 창업보육센터 입주기업 모집 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178897",
-   "date": "2026-08-13",
-   "deadline": "2026-08-27",
-   "region": "전국",
-   "categories": [
-    "입주기업",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "6c5ed91d070e1678": {
-   "id": "6c5ed91d070e1678",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026 대전 팁스타운 제2차 팁스 링크 일본 파트너 초청 상담회",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178892",
-   "date": "2026-08-13",
-   "deadline": "2026-08-28",
-   "region": "전국",
-   "categories": [
-    "투자"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "c30c73f70195c60f": {
-   "id": "c30c73f70195c60f",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026년 여성CEO 비즈니스 아카데미 호남권역 시즌 2",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178894",
-   "date": "2026-08-13",
-   "deadline": "2026-08-31",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "a2131bbae0a9fabe": {
-   "id": "a2131bbae0a9fabe",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "[무료 AI 역량강화 교육] 생성형 AI 기반 무역 금융 리스크 최적화 과정 (대전)",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178891",
-   "date": "2026-08-13",
-   "deadline": "2026-10-13",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "af19431e01fd2778": {
-   "id": "af19431e01fd2778",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "공공기술 기반 오픈이노베이션 밋업(with SK에코플랜트) 참여기업 모집 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178880",
-   "date": "2026-08-13",
-   "deadline": "2026-09-01",
-   "region": "전국",
-   "categories": [
-    "네트워킹",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "ffcd096bfdfb87e8": {
-   "id": "ffcd096bfdfb87e8",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "[숭실대학교 캠퍼스타운] 2026 숭실 스타트업 아카데미 9월 참여자 모집",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178890",
-   "date": "2026-08-13",
-   "deadline": "2026-09-18",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "0cb46d22ba0d6137": {
-   "id": "0cb46d22ba0d6137",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "충북 제37기(26년 4기) IP창업존 특화과정((예비)창업자 및 「모두의 창업」선정자 대상) 교육생 모집 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178888",
-   "date": "2026-08-13",
-   "deadline": "2026-09-03",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "6c2a82bb107776dd": {
-   "id": "6c2a82bb107776dd",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026 아트코리아랩 AI+기술융합 오픈이노베이션(2차) 참여기업 모집",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178881",
-   "date": "2026-08-13",
-   "deadline": "2026-08-24",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "2d46a46f291a8583": {
-   "id": "2d46a46f291a8583",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026년 경기 스타트업 아카데미 「창업기초 및 투자유치 과정(하반기)」 교육생 모집 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178886",
-   "date": "2026-08-13",
-   "deadline": "2026-08-26",
-   "region": "전국",
-   "categories": [
-    "투자",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "fe3f79c7f42492c2": {
-   "id": "fe3f79c7f42492c2",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026 창업경진대회(IMPACT ON 강북 : 아이디어와 투자로 만드는 강북의 창업 무대) 참가자 모집",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178884",
-   "date": "2026-08-13",
-   "deadline": "2026-08-26",
-   "region": "전국",
-   "categories": [
-    "투자",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "16f3da239678390f": {
-   "id": "16f3da239678390f",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "『BOUNCE 2026』 '스타트업 오픈이노베이션 페스타' 참여 스타트업 모집",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178883",
-   "date": "2026-08-13",
-   "deadline": "2026-09-02",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "921fdccfb4acdafc": {
-   "id": "921fdccfb4acdafc",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[충남] 금산군 2026년 미국 소비촉진 사업 참가기업 추가모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125456",
-   "date": "2026-08-13",
-   "deadline": "2026-08-24",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "b3f6dd9b585f3be1": {
-   "id": "b3f6dd9b585f3be1",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "2026년 우수인재 연계 기업인턴십 참여기업 수시모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125455",
-   "date": "2026-08-13",
-   "deadline": "2026-11-06",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "078691d9c140e1e1": {
-   "id": "078691d9c140e1e1",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[전남광주] 2026년 R&D 기반 혁신 실증스튜디오 운영사업 AIDX 스케일업 성장 지원사업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125454",
-   "date": "2026-08-13",
-   "deadline": "2026-08-25",
-   "region": "전국",
-   "categories": [
-    "R&D",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "0a49e8c692713e93": {
-   "id": "0a49e8c692713e93",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[대구] 2026년 패션뷰인대구 디지털마케팅 지원 D-Fashion Brand Content Lab 참가 디자이너 및 패션업체 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125453",
-   "date": "2026-08-13",
-   "deadline": "2026-08-18",
-   "region": "전국",
-   "categories": [
-    "홍보·마케팅"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "1cf78b1eb20540c1": {
-   "id": "1cf78b1eb20540c1",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[충남] 아산시 2026년 2차 로컬푸드 직매장 포장재 지원 사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125452",
-   "date": "2026-08-13",
-   "deadline": "2026-08-31",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "80ae9c47d373aff8": {
-   "id": "80ae9c47d373aff8",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[경북] 칠곡군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125451",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "717b406fd7674897": {
-   "id": "717b406fd7674897",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[충북] 2026년 2차 AX기업혁신센터 공동연구센터 시제품제작지원 사업 공고(지역혁신중심 대학지원체계(RISE))",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125450",
-   "date": "2026-08-13",
-   "deadline": "2026-08-31",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "484be606fded8256": {
-   "id": "484be606fded8256",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[경북] 김천시 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125449",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "ecf577ae73b60f2c": {
-   "id": "ecf577ae73b60f2c",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[대전] 2026년 시제품 제작 지원 참여기업 추가모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125448",
-   "date": "2026-08-13",
-   "deadline": "2026-08-20",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "099939496e127bdc": {
-   "id": "099939496e127bdc",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[충북] 2026년 2차 푸드테크 이노베이션 공동연구센터 시제품제작지원 사업 공고(지역혁신중심 대학지원체계(RISE))",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125447",
-   "date": "2026-08-13",
-   "deadline": "2026-08-31",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "d67622214ba115c8": {
-   "id": "d67622214ba115c8",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "2026년 2차 어린이제품 관련 영세기업 지원사업 참여기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125446",
-   "date": "2026-08-13",
-   "deadline": "2026-08-26",
-   "region": "전국",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "66e166646b7bd24d": {
-   "id": "66e166646b7bd24d",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[전남광주] 중국 현지 홍보부스 참여 농업경영체 모집 공고(전남광주통합특별시농업기술원 기술개발 우수 농식품)",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125445",
-   "date": "2026-08-13",
-   "deadline": "2026-08-18",
-   "region": "전국",
-   "categories": [
-    "R&D",
-    "홍보·마케팅"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "eee1da3267120db5": {
-   "id": "eee1da3267120db5",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[강원ㆍ충청권] 2026년 5차 중소기업 R&D 전담은행 투자지원 프로그램 신청기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125444",
-   "date": "2026-08-13",
-   "deadline": "2026-08-24",
-   "region": "전국",
-   "categories": [
-    "투자",
-    "R&D"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "e863926a57e0124d": {
-   "id": "e863926a57e0124d",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[전남광주] 2026년 하반기 해외 전시박람회 단체참가 업체 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125443",
-   "date": "2026-08-13",
-   "deadline": "2026-08-28",
-   "region": "전국",
-   "categories": [
-    "홍보·마케팅"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "8d7131bbe7fb258b": {
-   "id": "8d7131bbe7fb258b",
-   "source": "bizinfo",
-   "sourceName": "기업마당",
-   "title": "[충북] 2026년 2차 지능형 시스템 반도체 공동연구센터 시제품제작지원 사업 공고(지역혁신중심 대학지원체계(RISE))",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000125442",
-   "date": "2026-08-13",
-   "deadline": "2026-08-31",
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "03d3ee7cb09a173a": {
-   "id": "03d3ee7cb09a173a",
-   "source": "dcb",
-   "sourceName": "부산디자인진흥원",
-   "title": "2026 청년디자이너-소상공인 협업 디자인 프로젝트 발표평가 대상자 안내",
-   "url": "https://dcb.or.kr/01_news/?mcode=0401010000&mode=2&no=14490&page=1",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "8a08a4e4d6315cdd": {
-   "id": "8a08a4e4d6315cdd",
-   "source": "bipa",
-   "sourceName": "부산정보산업진흥원",
-   "title": "2026년 제2차 부산 콘텐츠코리아 랩 입주실 모집공고",
-   "url": "https://bipa.kr/board/business/view?seq=85307",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "입주기업",
-    "사업화"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "8f7cf6d08173bca7": {
-   "id": "8f7cf6d08173bca7",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "2026년 상수도사업본부 업무유공 직원 해외연수 진행업체 모집 공고",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79179&gosiGbn=A&curPage=3",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "122a1c1657280f9f": {
-   "id": "122a1c1657280f9f",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "2026년 제8회 부산광역시 모집공채 인수제안 공고",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79171&gosiGbn=A&curPage=3",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "c074a8f6f834f17d": {
-   "id": "c074a8f6f834f17d",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "제10기 부산광역시 재난관리기금운용심의위원회 여성위원 공개모집 공고",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79147&gosiGbn=A&curPage=3",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-13"
-  },
-  "5b30364278b4fc9e": {
-   "id": "5b30364278b4fc9e",
-   "source": "kstartup",
-   "sourceName": "K스타트업",
-   "title": "2026년 6회차 지식재산권 무료 초청교육 수요조사",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178885",
-   "date": "2026-08-13",
-   "deadline": "2026-09-14",
-   "region": "전국",
-   "categories": [
-    "특허·지재권"
-   ],
-   "firstSeen": "2026-08-14"
   },
   "084542e3eba4849b": {
    "id": "084542e3eba4849b",
@@ -6262,20 +5607,6 @@
    ],
    "firstSeen": "2026-08-31"
   },
-  "8759bfaaae8ffc76": {
-   "id": "8759bfaaae8ffc76",
-   "source": "bipa",
-   "sourceName": "부산정보산업진흥원",
-   "title": "부산 AI 페스티벌 - AI 콘텐츠 공모전 개최 안내(~9.1.(화) 12:00까지)",
-   "url": "https://bipa.kr/board/business/view?seq=85305",
-   "date": "2026-08-13",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-31"
-  },
   "278a10b88d74665a": {
    "id": "278a10b88d74665a",
    "source": "bizinfo",
@@ -10707,8 +10038,8 @@
    "source": "bizinfo",
    "sourceName": "기업마당",
    "title": "2026년 하반기 한국방송통신전파진흥원(KCA) 중소기업기술마켓 인증기술ㆍ제품 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000126412",
-   "date": "2026-09-11",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128353",
+   "date": "2026-12-11",
    "deadline": null,
    "region": "전국",
    "categories": [
@@ -36384,7 +35715,7 @@
    "source": "bepa",
    "sourceName": "부산경제진흥원",
    "title": "2026 부산광역시 사회적경제지원센터 성과공유회 및 공공구매 파트너십 데이 사전 신청 안내",
-   "url": "https://www.bepa.kr/kor/view.do?no=1502&idx=19801&view=view&pageIndex=1&sv=&sw=&sdate=&edate=&periodState=all&state=ing&temporary=0&items=소상공인",
+   "url": "https://www.bepa.kr/kor/view.do?no=1502&idx=19801&view=view&pageIndex=1&sv=&sw=&sdate=&edate=&periodState=all&state=end&temporary=0&items=소상공인",
    "date": "2026-12-09",
    "deadline": null,
    "region": "부산",
@@ -36692,6 +36023,306 @@
     "기타"
    ],
    "firstSeen": "2026-12-11"
+  },
+  "a01a239985dd757d": {
+   "id": "a01a239985dd757d",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
+   "date": "2026-12-11",
+   "deadline": "2026-12-16",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "3fb303e377e453ab": {
+   "id": "3fb303e377e453ab",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
+   "date": "2026-12-11",
+   "deadline": "2027-01-05",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "830e8333fc50d8be": {
+   "id": "830e8333fc50d8be",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
+   "date": "2026-12-11",
+   "deadline": "2026-12-20",
+   "region": "전국",
+   "categories": [
+    "입주기업",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "0a8c37534ec3838d": {
+   "id": "0a8c37534ec3838d",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972",
+   "date": "2026-12-09",
+   "deadline": "2026-12-17",
+   "region": "전국",
+   "categories": [
+    "입주기업",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "aaac9ef4a348b556": {
+   "id": "aaac9ef4a348b556",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 제조기반기업 공정자동화 구축 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128359",
+   "date": "2026-12-11",
+   "deadline": "2027-01-21",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "e21290f55bd34404": {
+   "id": "e21290f55bd34404",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 로봇활용 제조혁신 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128358",
+   "date": "2026-12-11",
+   "deadline": "2027-01-21",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "14912a7f0cf37b05": {
+   "id": "14912a7f0cf37b05",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "KT알파 쇼핑과 함께하는 가치ㆍ같이 방송 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128357",
+   "date": "2026-12-11",
+   "deadline": "2027-01-29",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "740aa8d24d5e5917": {
+   "id": "740aa8d24d5e5917",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 태국 방콕 지식재산ㆍ발명ㆍ혁신ㆍ기술 전시회 참가모집 연장 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128356",
+   "date": "2026-12-11",
+   "deadline": "2026-12-22",
+   "region": "전국",
+   "categories": [
+    "특허·지재권",
+    "홍보·마케팅"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "8975ce4231766290": {
+   "id": "8975ce4231766290",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[경북] 예천군 2027년 소상공인 경영안정 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128355",
+   "date": "2026-12-11",
+   "deadline": "2026-12-31",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "8fca36e05cf9974f": {
+   "id": "8fca36e05cf9974f",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[강원] 2026년 2차 기술사업화 바우처(BIZ-UP) 지원사업 모집 공고(지역성장인재양성체계(앵커)사업)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128354",
+   "date": "2026-12-11",
+   "deadline": "2026-12-18",
+   "region": "전국",
+   "categories": [
+    "R&D",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "94e1d428eca95cb2": {
+   "id": "94e1d428eca95cb2",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 해외공동물류센터 사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128352",
+   "date": "2026-12-11",
+   "deadline": "2026-12-20",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "0bbec054f3aaa8e9": {
+   "id": "0bbec054f3aaa8e9",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2026년 해외자원개발 특별융자사업(일반융자 포함) 집행계획 수정 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128351",
+   "date": "2026-12-11",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "c0c4ed2267e1bc77": {
+   "id": "c0c4ed2267e1bc77",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 ICT 학점연계 프로젝트 인턴십 사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128350",
+   "date": "2026-12-11",
+   "deadline": "2027-06-02",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "64df96ecda6f0806": {
+   "id": "64df96ecda6f0806",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 중소기업 수출지원사업 통합공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128349",
+   "date": "2026-12-11",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "홍보·마케팅",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "879f12ca9b5cdf8e": {
+   "id": "879f12ca9b5cdf8e",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2026년 IoT가전 개발 및 데이터분석 수요기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128348",
+   "date": "2026-12-11",
+   "deadline": "2026-12-30",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "cc924a65353f0689": {
+   "id": "cc924a65353f0689",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[경남] 의령군 2027년 청년창업농 맞춤형 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128347",
+   "date": "2026-12-11",
+   "deadline": "2026-12-22",
+   "region": "경남",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "d62f43cdf27d6c71": {
+   "id": "d62f43cdf27d6c71",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 미국 라스베가스 국제방송장비전시회 (NAB 2027) 한국관 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128346",
+   "date": "2026-12-11",
+   "deadline": "2026-12-16",
+   "region": "전국",
+   "categories": [
+    "홍보·마케팅",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "a3803533b3bea2a5": {
+   "id": "a3803533b3bea2a5",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[경남] 양산시 2026년 농어촌진흥기금 특별융자계획 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128345",
+   "date": "2026-12-11",
+   "deadline": "2026-12-18",
+   "region": "경남",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "1e6e91bd0b686f60": {
+   "id": "1e6e91bd0b686f60",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "2026 원주 청년디자인리빙랩 해커톤 운영 자료 - 팀별 워크시트",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-11",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "ea849dd0fb0cb384": {
+   "id": "ea849dd0fb0cb384",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "코리아디자인멤버십 첫 단독 성과전시, 역대 동문들도 한자리에...",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-11",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  "2f059bdfab6de679": {
+   "id": "2f059bdfab6de679",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "2027년도 문화선도산단 후보지 선정 공모 안내 - 관계부처 합동",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-11",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-12"
   }
  },
  "sources": [
@@ -36819,8 +36450,9 @@
    "id": "bscf",
    "name": "부산문화재단",
    "url": "https://www.bscf.or.kr",
-   "status": "ok",
-   "count": 11
+   "status": "fail",
+   "count": 0,
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bscf.or.kr%2Findex.do"
   },
   {
    "id": "dcamp",
