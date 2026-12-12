@@ -36331,7 +36331,7 @@
    "name": "K스타트업",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
    "status": "ok",
-   "count": 15
+   "count": 0
   },
   {
    "id": "bizinfo",
@@ -36450,9 +36450,8 @@
    "id": "bscf",
    "name": "부산문화재단",
    "url": "https://www.bscf.or.kr",
-   "status": "fail",
-   "count": 0,
-   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bscf.or.kr%2Findex.do"
+   "status": "ok",
+   "count": 11
   },
   {
    "id": "dcamp",
