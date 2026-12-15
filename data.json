@@ -257,20 +257,6 @@
    ],
    "firstSeen": "2026-08-15"
   },
-  "c8412ae0094f6113": {
-   "id": "c8412ae0094f6113",
-   "source": "kidp",
-   "sourceName": "한국디자인진흥원",
-   "title": "일관된 환경으로 안전을 만든다 - SK하이닉스·SK하이스텍 안전서비스디자인 사례. 커프웍스. 2024~",
-   "url": "https://kidp.or.kr/?menuno=1202",
-   "date": "2026-08-16",
-   "deadline": null,
-   "region": "전국",
-   "categories": [
-    "기타"
-   ],
-   "firstSeen": "2026-08-16"
-  },
   "f5c9d21fac1ae3e5": {
    "id": "f5c9d21fac1ae3e5",
    "source": "busan_gosi",
@@ -36264,6 +36250,90 @@
     "기타"
    ],
    "firstSeen": "2026-12-14"
+  },
+  "84cc7260534f2c62": {
+   "id": "84cc7260534f2c62",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
+   "date": "2026-12-14",
+   "deadline": "2027-01-07",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-15"
+  },
+  "67de3d283c04ca2d": {
+   "id": "67de3d283c04ca2d",
+   "source": "mss",
+   "sourceName": "중소벤처기업부",
+   "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326&parentSeq=1073326",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-15"
+  },
+  "649427f08681be3e": {
+   "id": "649427f08681be3e",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "퇴근 후에도 머물고 싶은 산단을 상상하다 - 원주 청년디자인리빙랩 해커톤 후기. 2026.12.12.",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-15"
+  },
+  "7e7946babff1f0f8": {
+   "id": "7e7946babff1f0f8",
+   "source": "bipa",
+   "sourceName": "부산정보산업진흥원",
+   "title": "2026 실감형 인터랙티브 게임 제작지원 및 실증 사업공고",
+   "url": "https://bipa.kr/board/business/view?seq=85557",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "부산",
+   "categories": [
+    "R&D"
+   ],
+   "firstSeen": "2026-12-15"
+  },
+  "7c823c1deb6f8817": {
+   "id": "7c823c1deb6f8817",
+   "source": "bscf",
+   "sourceName": "부산문화재단",
+   "title": "지원공모[모집] 2027 유스(Youth) 조선통신사 한일 대학생 교류사업 참가자 모집 안내",
+   "url": "https://www.bscf.or.kr/view.do?no=1010&pgMode=show&pbancSn=2478",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "부산",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-15"
+  },
+  "3b84d55a823151f2": {
+   "id": "3b84d55a823151f2",
+   "source": "dcamp",
+   "sourceName": "디캠프(d.camp)",
+   "title": "[재단 정보보안 수준 강화 컨설팅 용역] 입찰 공고(마감)",
+   "url": "https://dcamp.kr/news/notice/7961",
+   "date": "2026-11-20",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-15"
   }
  },
  "sources": [
@@ -36385,14 +36455,14 @@
    "url": "https://www.busan.go.kr/nbgosi",
    "status": "fail",
    "count": 0,
-   "error": "408 Client Error: Request Timeout for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
   },
   {
    "id": "bscf",
    "name": "부산문화재단",
    "url": "https://www.bscf.or.kr",
    "status": "ok",
-   "count": 11
+   "count": 12
   },
   {
    "id": "dcamp",
