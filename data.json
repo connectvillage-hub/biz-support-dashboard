@@ -257,20 +257,6 @@
    ],
    "firstSeen": "2026-08-15"
   },
-  "f5c9d21fac1ae3e5": {
-   "id": "f5c9d21fac1ae3e5",
-   "source": "busan_gosi",
-   "sourceName": "부산광역시 고시공고",
-   "title": "제14회 부산광역시 아름다운 조경상 공모 공고",
-   "url": "https://www.busan.go.kr/nbgosi/view?sno=79119&gosiGbn=A&curPage=3",
-   "date": "2026-08-17",
-   "deadline": null,
-   "region": "부산",
-   "categories": [
-    "사업화"
-   ],
-   "firstSeen": "2026-08-17"
-  },
   "6c521dc445e7f74b": {
    "id": "6c521dc445e7f74b",
    "source": "kstartup",
@@ -29586,9 +29572,9 @@
    "source": "bizinfo",
    "sourceName": "기업마당",
    "title": "[충남] 태안군 2027년 청년어촌정착 지원사업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128001",
-   "date": "2026-11-18",
-   "deadline": "2026-11-25",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128406",
+   "date": "2026-12-15",
+   "deadline": "2027-01-04",
    "region": "전국",
    "categories": [
     "사업화"
@@ -36334,6 +36320,276 @@
     "사업화"
    ],
    "firstSeen": "2026-12-15"
+  },
+  "71c2abfe073c9b22": {
+   "id": "71c2abfe073c9b22",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980",
+   "date": "2026-12-10",
+   "deadline": "2027-01-06",
+   "region": "경남",
+   "categories": [
+    "입주기업"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "3e619365c6c8088b": {
+   "id": "3e619365c6c8088b",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[충남] 태안군 농촌 신활력플러스사업 태안군 청년농업인 공동영농서비스 기반 구축 지원사업 참여 농업법인 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128408",
+   "date": "2026-12-15",
+   "deadline": "2026-12-21",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "67f980e741b09abf": {
+   "id": "67f980e741b09abf",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 태국 방콕 호레카 전시회 (THAIFEX-HOREC Asia) 한국관 참가 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128407",
+   "date": "2026-12-15",
+   "deadline": "2026-12-28",
+   "region": "전국",
+   "categories": [
+    "홍보·마케팅"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "7de3b401c0ee337f": {
+   "id": "7de3b401c0ee337f",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[충남] 청양군 청년창업공간 누구나가게 본점ㆍ정산점 A구역 창업도전자 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128405",
+   "date": "2026-12-15",
+   "deadline": "2026-12-24",
+   "region": "전국",
+   "categories": [
+    "입주기업",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "97d4c9cd9bb3fae7": {
+   "id": "97d4c9cd9bb3fae7",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 1차 국가신약개발사업 신규지원 대상과제 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128404",
+   "date": "2026-12-15",
+   "deadline": "2027-01-14",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "2d58bfa40e540c6e": {
+   "id": "2d58bfa40e540c6e",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[경기] 포천시 2026년 하반기 2차 식품제조가공업소 HACCP 인증 수수료 지원사업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128403",
+   "date": "2026-12-15",
+   "deadline": "2026-12-24",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "a0cdcc6adc38b314": {
+   "id": "a0cdcc6adc38b314",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[전남광주] 2027년 친환경 HDPE 소형어선 규제자유특구 특구사업자 기술사업화를 위한 기업지원 프로그램 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128402",
+   "date": "2026-12-15",
+   "deadline": "2026-12-29",
+   "region": "전국",
+   "categories": [
+    "R&D",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "73886037d9fd7dd8": {
+   "id": "73886037d9fd7dd8",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[강원] 2027년 국방기술진흥연구소 강원국방벤처센터 협약기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128401",
+   "date": "2026-12-15",
+   "deadline": "2027-01-22",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "2f8613d6a41f4edf": {
+   "id": "2f8613d6a41f4edf",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[경남] 2027년 키르키즈스탄 메디엑스포 참가 업체 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128400",
+   "date": "2026-12-15",
+   "deadline": "2027-01-08",
+   "region": "경남",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "9ea50730a3ce829d": {
+   "id": "9ea50730a3ce829d",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[전남광주] 여수시 2027년 농업기술보급 시범사업 신청 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128399",
+   "date": "2026-12-15",
+   "deadline": "2027-01-19",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "ab6d2f6d135cd3d9": {
+   "id": "ab6d2f6d135cd3d9",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128398",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "55b78dc83fe64546": {
+   "id": "55b78dc83fe64546",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 양자산업협력사업 시행계획 수시 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128397",
+   "date": "2026-12-15",
+   "deadline": "2026-12-28",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "77488ac6b5b21571": {
+   "id": "77488ac6b5b21571",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 중국 상하이 화동권 프리미엄 소비재 글로벌 판로개척 수출컨소시엄 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128396",
+   "date": "2026-12-15",
+   "deadline": "2026-12-27",
+   "region": "전국",
+   "categories": [
+    "홍보·마케팅",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "9baae1385f1ff597": {
+   "id": "9baae1385f1ff597",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[경기] 광명시 2026년 상권친화형 도시조성 지원사업 사업 소상공인 분야 변경 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128395",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "006f61ce5addaeb3": {
+   "id": "006f61ce5addaeb3",
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 일본 치바 건설기계 및 건설기술 시장진출 수출컨소시엄 (CSPI 2027) 한국관 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128394",
+   "date": "2026-12-15",
+   "deadline": "2026-12-28",
+   "region": "전국",
+   "categories": [
+    "홍보·마케팅",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "c264ecd7606ca8bf": {
+   "id": "c264ecd7606ca8bf",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "안전서비스디자인사업 참여기업인 감성플랜·텐지노그룹이 ‘현대모비스 글로벌 안전디자인 표준'으로 글로벌 디자인 잇 어워드 2026에서 대상 수상",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-16",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "0a434da4deffe20e": {
+   "id": "0a434da4deffe20e",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "김현선디자인연구소, 안전서비스디자인사업 결과로 ‘2026 DFA 아시아 디자인 어워드’ 금상 수상",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-16",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "9c6212b9604632bc": {
+   "id": "9c6212b9604632bc",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "2027 디자인계 신년인사회 참가신청 안내",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-15",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  "0792b544351e3bde": {
+   "id": "0792b544351e3bde",
+   "source": "arte",
+   "sourceName": "한국문화예술교육진흥원",
+   "title": "2027 학교예술강사 지원사업 및 기획사업 운영기관 공모 안내",
+   "url": "https://arte.or.kr/notice/business/notice/Business_BoardView.do?board_id=BRD_ID0084161",
+   "date": "2026-12-15",
+   "deadline": "2026-12-29",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-16"
   }
  },
  "sources": [
