@@ -36058,6 +36058,90 @@
     "기타"
    ],
    "firstSeen": "2026-12-18"
+  },
+  "44ff3c4c8bda6fbb": {
+   "id": "44ff3c4c8bda6fbb",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992",
+   "date": "2026-12-18",
+   "deadline": "2027-01-10",
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  "2093f775f1fef8fe": {
+   "id": "2093f775f1fef8fe",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "2027년 상반기 KDB NextONE 전북 1기 스타트업 모집",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180001",
+   "date": "2026-12-18",
+   "deadline": "2026-12-18",
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  "3102d1586ce3fb6c": {
+   "id": "3102d1586ce3fb6c",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "(인터뷰) 혼자 걷던 성장의 길, 배움으로 서로를 잇는 산단을 그리다 - 원주 청년디자인리빙랩 해커톤 자기계발팀과 퍼실리테이터 정인애의 이야기",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-18",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  "7b965808e39a705c": {
+   "id": "7b965808e39a705c",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "(인터뷰) 혼자이고 싶지만, 외롭고 싶지는 않아 - 원주 청년디자인리빙랩 해커톤 문화·여가팀 퍼실리테이터 박재민 대표의 이야기",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-18",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  "c4ac8a27bdc16901": {
+   "id": "c4ac8a27bdc16901",
+   "source": "bscf",
+   "sourceName": "부산문화재단",
+   "title": "2027 부산문화예술교육 지원사업 공모 안내❍ 공고기간: 26. 12. 18.(금) ~ 27. 1. 11.(월) ▷ 25일간 ❍ 접수기간: 27. 1. 4.(월) ~ 27. 1. 11.(월) 17:00까지 ※ 기한 이후 접수 불가 ❍ 접수방법: 국가문화예술지원시스템(www.ncas.or.kr)을 통한 온라인 접수",
+   "url": "https://www.bscf.or.kr/view.do?pageIndex=1&pgMode=show&sv=title&sw=&no=1010&nowUrl=%2Fview.do%3Fno%3D1010&siteId=SITE003&pbancSn=2483&_csrf=0fde2569-9b70-434a-86d9-beff6d813056#none",
+   "date": "2026-12-18",
+   "deadline": null,
+   "region": "부산",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  "6d43d7f2b8193a8f": {
+   "id": "6d43d7f2b8193a8f",
+   "source": "bscf",
+   "sourceName": "부산문화재단",
+   "title": "지원공모[공고] 2027 부산문화예술교육 지원사업 공모 안내",
+   "url": "https://www.bscf.or.kr/view.do?no=1010&pgMode=show&pbancSn=2483",
+   "date": "2026-12-18",
+   "deadline": null,
+   "region": "부산",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-18"
   }
  },
  "sources": [
@@ -36186,7 +36270,7 @@
    "name": "부산문화재단",
    "url": "https://www.bscf.or.kr",
    "status": "ok",
-   "count": 11
+   "count": 13
   },
   {
    "id": "dcamp",
