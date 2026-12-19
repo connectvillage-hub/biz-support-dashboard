@@ -35980,9 +35980,8 @@
    "id": "busanstartup",
    "name": "부산창업포털",
    "url": "https://www.busanstartup.kr/biz_sup?deadline=N&mcode=biz02",
-   "status": "fail",
-   "count": 0,
-   "error": "502 Server Error: Bad Gateway for url: https://www.busanstartup.kr/_Api/bizListData?deadline=N&mcode=biz02&pageNo=1"
+   "status": "ok",
+   "count": 10
   },
   {
    "id": "dcb",
