@@ -25407,9 +25407,9 @@
    "source": "kstartup",
    "sourceName": "K스타트업",
    "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179776",
-   "date": "2026-11-11",
-   "deadline": "2026-11-20",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
+   "date": "2026-12-22",
+   "deadline": "2026-12-24",
    "region": "서울",
    "categories": [
     "입주기업",
@@ -35774,6 +35774,49 @@
     "사업화"
    ],
    "firstSeen": "2026-12-21"
+  },
+  "e9a79bce9b768806": {
+   "id": "e9a79bce9b768806",
+   "source": "kstartup",
+   "sourceName": "K스타트업",
+   "title": "[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+   "date": "2026-12-22",
+   "deadline": "2026-12-27",
+   "region": "서울",
+   "categories": [
+    "입주기업",
+    "사업화"
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  "2a6a2044de7e47e1": {
+   "id": "2a6a2044de7e47e1",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "한국디자인진흥원 노사공동 사랑의 생필품 나눔 봉사 실시",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-22",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  "86b12394fdd8f635": {
+   "id": "86b12394fdd8f635",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "산업단지를 바꾸는 아이디어, 정책을 바꾸는 방법 - 인천 청년디자인리빙랩 해커톤 후기",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-22",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "사업화"
+   ],
+   "firstSeen": "2026-12-22"
   }
  },
  "sources": [
@@ -35788,15 +35831,17 @@
    "id": "bizinfo",
    "name": "기업마당",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
-   "status": "ok",
-   "count": 15
+   "status": "fail",
+   "count": 0,
+   "error": "520 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bizinfo.go.kr%2Fsii%2Fsiia%2FselectSIIA200View.do"
   },
   {
    "id": "mss",
    "name": "중소벤처기업부",
    "url": "https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310",
-   "status": "ok",
-   "count": 10
+   "status": "fail",
+   "count": 0,
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.mss.go.kr%2Fsite%2Fsmba%2Fex%2Fbbs%2FList.do%3FcbIdx%3D310"
   },
   {
    "id": "kidp",
@@ -35817,7 +35862,7 @@
    "name": "한국문화예술교육진흥원",
    "url": "https://arte.or.kr/notice/business/notice/Business_BoardList.do",
    "status": "ok",
-   "count": 15
+   "count": 0
   },
   {
    "id": "semas",
@@ -35895,7 +35940,7 @@
    "url": "https://www.busan.go.kr/nbgosi",
    "status": "fail",
    "count": 0,
-   "error": "502 Server Error: Bad Gateway for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
   },
   {
    "id": "bscf",
