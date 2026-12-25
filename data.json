@@ -35250,6 +35250,48 @@
     "사업화"
    ],
    "firstSeen": "2026-12-24"
+  },
+  "5ac05bc17d019d55": {
+   "id": "5ac05bc17d019d55",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "(인터뷰) 산업단지는 일하는 곳으로만 존재해야 하는가? – 인천 청년디자인리빙랩 해커톤 안전·환경팀 퍼실리테이터 마경남 교수의 이야기",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-25",
+   "deadline": null,
+   "region": "경남",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  "a2f1643d92694736": {
+   "id": "a2f1643d92694736",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "(인터뷰) 누군가의 편의가 다른 누군가의 불편이 된다면 – 인천 청년디자인리빙랩 해커톤 교통·이동팀 퍼실리테이터 윤성오의 이야기",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-25",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  "81b29ded32cb7bbc": {
+   "id": "81b29ded32cb7bbc",
+   "source": "kidp",
+   "sourceName": "한국디자인진흥원",
+   "title": "(인터뷰) 점심시간의 작은 행복이 산업단지를 바꿀 수 있다면 - 인천 청년디자인리빙랩 해커톤 생활·업무편의팀 퍼실리테이터 장사무엘 팀장의 이야기",
+   "url": "https://kidp.or.kr/?menuno=1202",
+   "date": "2026-12-25",
+   "deadline": null,
+   "region": "전국",
+   "categories": [
+    "기타"
+   ],
+   "firstSeen": "2026-12-25"
   }
  },
  "sources": [
@@ -35371,7 +35413,7 @@
    "url": "https://www.busan.go.kr/nbgosi",
    "status": "fail",
    "count": 0,
-   "error": "408 Client Error: Request Timeout for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
+   "error": "522 Server Error: <none> for url: https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.busan.go.kr%2Fnbgosi%3FcurPage%3D1"
   },
   {
    "id": "bscf",
